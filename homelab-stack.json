@@ -16,7 +16,7 @@
     {
       "name": "SMTP_SENDER",
       "kind": "env",
-      "description": "The From address of Authelia's mail, such as Authelia <authelia@example.com>. Unset, it is authelia@ your domain.",
+      "description": "The From address of Authelia's mail, such as Authelia <authelia@example.com>. Unset, it is authelia@<your domain>.",
       "required": false
     },
     {
