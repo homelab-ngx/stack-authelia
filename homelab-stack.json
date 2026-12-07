@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 13,
   "name": "authelia",
   "nixpkgs": "nixos-unstable",
   "icon": "authelia",
@@ -67,6 +67,6 @@
     "http": { "port": 9091, "path": "/api/health" }
   },
   "services": [
-    { "unit": "authelia-main.service", "icon": "authelia" }
+    { "unit": "authelia-main.service", "icon": "authelia", "package": "config.services.authelia.instances.main.package" }
   ]
 }
