@@ -162,6 +162,12 @@ To restore, or to move an existing install in:
 <!-- manifest:start -->
 <!-- Made from homelab-stack.json. Change the manifest, not these lines. -->
 
+Authelia authentication server configured as an OpenID Connect provider.
+
+## Services
+
+- [Authelia](https://www.authelia.com) (`authelia-main.service`): Single sign-on and multi-factor authentication portal for web apps.
+
 ## Grants
 
 You approve each of these before the stack starts.
@@ -200,7 +206,7 @@ An update is kept when all of this holds, and rolled back when it does not.
 - `authelia-main.service` is active.
 - Port 9091 answers at `/api/health`.
 
-Manifest version 1.0, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
+Manifest version 1.1, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
 
 <!-- manifest:end -->
 
