@@ -1,9 +1,19 @@
 {
   "$schema": "https://homelab-ngx.com/schema/stack-1.json",
-  "version": "1.0",
+  "version": "1.1",
   "name": "authelia",
+  "description": "Authelia authentication server configured as an OpenID Connect provider.",
   "nixpkgs": "nixos-unstable",
-  "services": [{ "unit": "authelia-main.service", "icon": "authelia", "package": "config.services.authelia.instances.main.package" }],
+  "services": [
+    {
+      "unit": "authelia-main.service",
+      "label": "Authelia",
+      "description": "Single sign-on and multi-factor authentication portal for web apps.",
+      "upstream": "https://www.authelia.com",
+      "icon": "authelia",
+      "package": "config.services.authelia.instances.main.package"
+    }
+  ],
   "grants": {
     "routes": [{ "host": "authelia", "port": 9091 }]
   },
